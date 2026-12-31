@@ -1,5 +1,3 @@
-# udpclient.py  实验三 UDP socket 文件传输 —— 发送端（client）
-# 学号：251006122   姓名：苏银燕
 # GitHub 仓库：https://github.com/yssyss-maker/network-lab
 
 
